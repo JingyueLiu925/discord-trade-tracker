@@ -1,0 +1,8 @@
+discord.py>=2.3.2
+python-dotenv>=1.0.0
+aiohttp>=3.9.0
+aiosqlite>=0.20.0
+pydantic>=2.5.0
+google-genai>=1.0.0
+longport>=1.0.0
+python-dateutil>=2.9.0

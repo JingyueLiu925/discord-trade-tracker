@@ -1,0 +1,41 @@
+# ── Credentials & local config ───────────────────────────────────────────────
+.env
+.env.local
+*.env
+bot/.env
+
+# ── Private: user-token reader (NOT for open-source) ─────────────────────────
+# This directory uses a Discord user token which violates Discord ToS.
+# Keep it local only — never commit to a public repository.
+user_token_reader/
+
+# ── Database ─────────────────────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Claude Code local config ─────────────────────────────────────────────────
+.claude/
+
+# ── IDE / OS ──────────────────────────────────────────────────────────────────
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
